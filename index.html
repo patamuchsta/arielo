@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía informativa sobre los destinos turísticos más emblemáticos de California. Historia, naturaleza y cultura en un solo lugar.">
+    <title>Explora California: Guía Informativa de Viajes 2026</title>
+    
+    <style>
+        /* PALETA DE COLORES PROFESIONAL MULTICOLOR */
+        :root {
+            --naranja-california: #FF6D00;
+            --azul-oceano: #0091EA;
+            --verde-parque: #2E7D32;
+            --amarillo-sol: #FFD600;
+            --purpura-sunset: #6A1B9A;
+            --fondo-gris: #F5F7FA;
+            --texto-oscuro: #263238;
+            --blanco: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--fondo-gris);
+            color: var(--texto-oscuro);
+            line-height: 1.6;
+        }
+
+        /* NAVEGACIÓN */
+        nav {
+            background: var(--blanco);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: var(--naranja-california);
+            text-transform: uppercase;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--texto-oscuro);
+            margin-left: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--azul-oceano);
+        }
+
+        /* HERO SECTION MULTICOLOR */
+        header {
+            background: linear-gradient(135deg, var(--azul-oceano), var(--purpura-sunset));
+            color: var(--blanco);
+            padding: 100px 5%;
+            text-align: center;
+            border-bottom: 8px solid var(--amarillo-sol);
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* SECCIONES PRINCIPALES */
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-intro h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: var(--verde-parque);
+        }
+
+        /* GRID DE DESTINOS */
+        .destinos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--blanco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-top: 5px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Bordes de colores diferentes para cada card */
+        .card-azul { border-top-color: var(--azul-oceano); }
+        .card-naranja { border-top-color: var(--naranja-california); }
+        .card-verde { border-top-color: var(--verde-parque); }
+
+        .card-image {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        /* SECCIÓN INFORMATIVA INTERACTIVA */
+        .info-interactiva {
+            background: var(--blanco);
+            padding: 50px;
+            border-radius: 20px;
+            margin: 80px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .info-text { flex: 1; min-width: 300px; }
+        .info-box {
+            flex: 1;
+            min-width: 300px;
+            background: var(--fondo-gris);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 10px solid var(--amarillo-sol);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1a1a1a;
+            color: #d1d1d1;
+            padding: 60px 5% 20px;
+            margin-top: 100px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-content h4 {
+            color: var(--blanco);
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            display: block;
+            color: #aaa;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover { color: var(--amarillo-sol); }
+
+        .legal {
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.75rem;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .info-interactiva { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">California Guide</div>
+        <div class="nav-links">
+            <a href="#destinos">Destinos</a>
+            <a href="#datos">Información</a>
+            <a href="#clima">Clima Actual</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>El Estado Dorado te Espera</h1>
+        <p>Descubre la diversidad de paisajes que definen a California, desde costas escarpadas hasta valles fértiles y parques nacionales protegidos.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="section-intro" id="destinos">
+            <h2>Lugares Imprescindibles</h2>
+            <p>Un recorrido por la geografía de la Costa Oeste.</p>
+        </section>
+
+        <div class="destinos-grid">
+            <article class="card card-azul">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3 style="color: var(--azul-oceano);">Puente Golden Gate</h3>
+                    <p>Situado en San Francisco, este hito de la ingeniería moderna conecta la ciudad con el condado de Marin. Es famoso por su color Naranja Internacional y sus frecuentes mantos de niebla.</p>
+                </div>
+            </article>
+
+            <article class="card card-naranja">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1422393462206-207b0fbd8d6b?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3 style="color: var(--naranja-california);">Parque Nacional Yosemite</h3>
+                    <p>Ubicado en las montañas de Sierra Nevada, es reconocido mundialmente por sus impresionantes acantilados de granito, cascadas de gran altura y secuoyas gigantes.</p>
+                </div>
+            </article>
+
+            <article class="card card-verde">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1510596713412-560302450411?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3 style="color: var(--verde-parque);">Big Sur</h3>
+                    <p>Esta región costera ofrece algunas de las rutas más pintorescas del mundo, donde las montañas de Santa Lucía se elevan abruptamente sobre el Océano Pacífico.</p>
+                </div>
+            </article>
+        </div>
+
+        <section class="info-interactiva" id="datos">
+            <div class="info-text">
+                <h2 style="color: var(--purpura-sunset);">Planificación Inteligente</h2>
+                <p>California es el estado más poblado de Estados Unidos y cuenta con una extensión territorial comparable a muchos países europeos. Es fundamental entender las distancias y las zonas climáticas antes de su visita.</p>
+            </div>
+            <div class="info-box">
+                <h4 id="fact-title">Cargando dato cultural...</h4>
+                <p id="fact-content" style="margin: 15px 0; font-weight: 500;"></p>
+                <button onclick="changeFact()" style="background: var(--azul-oceano); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold;">Siguiente Dato</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Secciones</h4>
+                <div class="footer-links">
+                    <a href="#destinos">Principales Sitios</a>
+                    <a href="#datos">Curiosidades</a>
+                    <a href="#">Guía de Parques</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Información Legal</h4>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                    <a href="#">Contacto Editorial</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Nota Informativa</h4>
+                <p style="font-size: 0.8rem; line-height: 1.4;">Este portal tiene propósitos exclusivamente educativos e informativos sobre geografía y turismo en California.</p>
+            </div>
+        </div>
+        <div class="legal">
+            <p>&copy; 2026 Guía Informativa de California. Todos los derechos reservados. Cumplimos con las políticas de transparencia de Google Ads.</p>
+        </div>
+    </footer>
+
+    <script>
+        const facts = [
+            { title: "Sexta Economía Mundial", content: "Si California fuera un país independiente, su economía sería la sexta más grande del mundo, superando a la de muchos países desarrollados." },
+            { title: "Diversidad Biológica", content: "El estado alberga tanto el punto más alto (Monte Whitney) como el más bajo (Badwater Basin) de los Estados Unidos contiguos." },
+            { title: "Cultura Cinematográfica", content: "Hollywood, en Los Ángeles, produce la mayoría de las películas consumidas globalmente, definiendo gran parte de la cultura popular moderna." },
+            { title: "Innovación Tecnológica", content: "Silicon Valley es el epicentro mundial de la tecnología, hogar de gigantes como Apple, Google y Meta." }
+        ];
+
+        let factIndex = 0;
+
+        function changeFact() {
+            const titleEl = document.getElementById('fact-title');
+            const contentEl = document.getElementById('fact-content');
+            
+            titleEl.style.opacity = '0';
+            contentEl.style.opacity = '0';
+
+            setTimeout(() => {
+                titleEl.innerText = facts[factIndex].title;
+                contentEl.innerText = facts[factIndex].content;
+                titleEl.style.opacity = '1';
+                contentEl.style.opacity = '1';
+                factIndex = (factIndex + 1) % facts.length;
+            }, 300);
+        }
+
+        // Estilos para la transición de datos
+        document.getElementById('fact-title').style.transition = 'opacity 0.3s ease';
+        document.getElementById('fact-content').style.transition = 'opacity 0.3s ease';
+
+        // Inicializar primer dato
+        changeFact();
+    </script>
+</body>
+</html>
